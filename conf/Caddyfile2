@@ -1,0 +1,11 @@
+{
+	servers localhost {
+		protocols h1 h2
+	}
+}
+
+localhost {
+	root * /srv
+	file_server
+  tls internal
+}
